@@ -5,9 +5,9 @@ const weddings = [
     region: "东亚 · 日本",
     lat: 35.68, lng: 139.69,
     customs: "神前式：在神社由神主主持，三献之仪（sansankudo）——新人从三只杯子各饮三次清酒，象征两家结合。新娘先穿纯白 shiromuku，后换色彩丰富的 uchikake。注重简洁、肃穆与家族传承。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Shinto_wedding_ceremony_at_Meiji_Shrine.jpg/800px-Shinto_wedding_ceremony_at_Meiji_Shrine.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Shinto_wedding_ceremony.jpg/800px-Shinto_wedding_ceremony.jpg",
     video: "https://www.youtube.com/results?search_query=Japanese+Shinto+wedding+sansankudo",
-    sources: ["https://www.weddingtraditions.org/", "https://en.wikipedia.org/wiki/Marriage_in_Japan"]
+    sources: ["https://www.weddingtraditions.org/", "https://en.wikipedia.org/wiki/Marriage_in_Japan", "https://commons.wikimedia.org/wiki/File:Shinto_wedding_ceremony.jpg"]
   },
   {
     id: "india",
@@ -15,9 +15,9 @@ const weddings = [
     region: "南亚 · 印度",
     lat: 28.61, lng: 77.23,
     customs: "多日庆典：Mehndi（海娜夜）、Sangeet（歌舞）、Vivaah 主仪式。Saptapadi（七步绕火）是核心誓约。新娘常穿红金 lehenga 或 sari，象征吉祥与繁荣。强调家庭、宗教与社区参与。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Indian_Hindu_wedding.jpg/800px-Indian_Hindu_wedding.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Indian_wedding.jpg/800px-Indian_wedding.jpg",
     video: "https://www.youtube.com/results?search_query=Indian+Hindu+wedding+saptapadi",
-    sources: ["https://www.theknot.com/content/favorite-wedding-traditions-from-around-the-world", "https://en.wikipedia.org/wiki/Hindu_wedding"]
+    sources: ["https://www.theknot.com/content/favorite-wedding-traditions-from-around-the-world", "https://en.wikipedia.org/wiki/Hindu_wedding", "https://commons.wikimedia.org/wiki/File:Indian_wedding.jpg"]
   },
   {
     id: "china",
