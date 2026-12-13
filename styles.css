@@ -1,0 +1,92 @@
+:root {
+  --bg: #f5f5f7;
+  --text: #1d1d1f;
+  --secondary: #86868b;
+  --accent: #0071e3;
+  --panel: rgba(255,255,255,0.92);
+  --shadow: 0 8px 32px rgba(0,0,0,0.08);
+  --radius: 18px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+header {
+  position: absolute;
+  top: 20px;
+  left: 24px;
+  z-index: 1000;
+  background: var(--panel);
+  backdrop-filter: blur(20px);
+  padding: 16px 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+h1 { font-size: 28px; font-weight: 600; letter-spacing: -0.5px; }
+.subtitle { font-size: 14px; color: var(--secondary); margin-top: 4px; font-weight: 400; }
+#map { height: 100vh; width: 100%; }
+.panel {
+  position: absolute;
+  right: 24px;
+  top: 100px;
+  width: 420px;
+  max-height: calc(100vh - 140px);
+  background: var(--panel);
+  backdrop-filter: blur(24px);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px;
+  overflow-y: auto;
+  z-index: 1000;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.panel.hidden { opacity: 0; pointer-events: none; transform: translateX(20px); }
+.close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--secondary);
+}
+.card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+h2 { font-size: 22px; font-weight: 600; margin-bottom: 8px; letter-spacing: -0.3px; }
+.meta { font-size: 13px; color: var(--secondary); margin-bottom: 16px; }
+.customs { font-size: 15px; line-height: 1.6; margin-bottom: 16px; }
+.links a {
+  display: inline-block;
+  margin-right: 12px;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+.links a:hover { text-decoration: underline; }
+.video-link {
+  display: block;
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: white;
+  border-radius: 12px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  .panel { width: calc(100% - 32px); right: 16px; top: auto; bottom: 16px; max-height: 50vh; }
+  header { left: 16px; right: 16px; }
+}
